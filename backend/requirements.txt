@@ -1,0 +1,9 @@
+fastapi[standard]
+langchain
+langchain-community
+langchain-groq
+pypdf
+python-docx
+faiss-cpu
+pytesseract
+uvicorn

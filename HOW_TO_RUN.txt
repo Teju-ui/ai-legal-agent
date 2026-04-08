@@ -1,0 +1,34 @@
+=== AI Legal Document Action Agent ===
+Step-By-Step Guide To Run The Servers Locally
+
+If you ever restart your computer or stop the terminals, simply follow these two steps.
+Open two separate terminal windows (like PowerShell or Command Prompt).
+
+======================================
+TERMINAL 1: START THE BACKEND (FASTAPI)
+======================================
+1. Navigate to the backend folder:
+   cd C:\Users\tejut\legal\backend
+
+2. Start the FastAPI server using the dedicated virtual environment Python:
+   .\venv\Scripts\uvicorn.exe main:app --reload
+
+*Note: The backend will boot up and should say "Application startup complete". It will run on port 8000. It is correctly reading your Groq API key from the .env file.
+
+======================================
+TERMINAL 2: START THE FRONTEND (NEXT.JS)
+======================================
+1. Navigate to the frontend folder:
+   cd C:\Users\tejut\legal\frontend
+
+2. Start the App Router:
+   npm run dev
+
+*Note: It will launch at http://localhost:3000
+
+======================================
+HOW TO USE IT
+======================================
+- Open your browser to http://localhost:3000
+- Drag a .pdf or .txt file to the dashboard
+- Click around the sidebar to view Risk Summaries, or use the Chat Assistant to ask questions about your document!

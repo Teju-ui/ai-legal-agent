@@ -1,0 +1,58 @@
+# Step-by-Step Guide to Pushing This Project to GitHub
+
+Follow these instructions to push your project to a new GitHub repository:
+
+## Step 1: Initialize Git
+Open your terminal, navigate to the root of your project directory (`c:\Users\tejut\ai-legal-agent`), and initialize the local repository (if you haven't already):
+```bash
+git init
+```
+
+## Step 2: Stage Your Files
+Add all your project files to the staging area to prepare them for the commit:
+```bash
+git add .
+```
+
+## Step 3: Commit Your Changes
+Commit the staged files with a descriptive message:
+```bash
+git commit -m "Initial commit for AI Legal Agent"
+```
+
+## Step 4: Create a New Repository on GitHub
+1. Go to [GitHub](https://github.com/new) and log into your account.
+2. Enter a repository name (e.g., `ai-legal-agent`).
+3. Choose whether the repository should be **Public** or **Private**.
+4. **Important:** Do NOT check "Add a README", "Add .gitignore", or "Choose a license" since your project likely already has these files.
+5. Click **Create repository**.
+
+## Step 5: Link Local Repository to GitHub
+Copy the URL of your newly created GitHub repository. In your terminal, link your local repository to the GitHub remote repository:
+```bash
+git remote add origin <YOUR_GITHUB_REPO_URL>
+```
+*(Example: `git remote add origin https://github.com/tejut/ai-legal-agent.git`)*
+
+## Step 6: Rename the Main Branch
+Ensure your primary branch is named `main` (which is the modern standard):
+```bash
+git branch -M main
+```
+
+## Step 7: Push Your Code to GitHub
+Push your local code to the remote repository on GitHub:
+```bash
+git push -u origin main
+```
+*Note: The `-u` flag links your local `main` branch to the remote `main` branch, so in the future you can just type `git push`.*
+
+---
+
+## How to push future updates?
+Whenever you make changes to your project, run these three commands to push the updates to GitHub:
+```bash
+git add .
+git commit -m "Description of the changes you made"
+git push
+```
